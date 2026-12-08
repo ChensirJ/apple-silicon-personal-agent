@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+.swiftpm/
+.venv/
+dist/
+models/
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+*.heic
+*.jpg
