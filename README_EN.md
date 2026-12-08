@@ -7,6 +7,18 @@ Built around a heterogeneous **“Always-on Low-Power NPU/Metal Cerebellum + On-
 
 ---
 
+## Architecture & UI Preview
+
+![SiliconAgent Architecture](docs/images/architecture.svg)
+
+### Temporal RAG & Streaming Markdown Console
+![Temporal RAG Console](docs/images/preview-rag.svg)
+
+### Hardware Telemetry & Dual-Layer Privacy Guard
+![Hardware Telemetry & Privacy Guard](docs/images/preview-telemetry.svg)
+
+---
+
 ## Key Features
 
 - **Zero-Copy Metal Frame Deduplication**: Captures `IOSurface`-backed frames via `ScreenCaptureKit` and computes 64-bit perceptual hashes (pHash) directly on GPU with custom Metal compute shaders (`MTLStorageModeShared` + `CVMetalTextureCache`), dropping static frames before OCR or disk writes.

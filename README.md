@@ -7,6 +7,18 @@
 
 ---
 
+## 界面预览与系统架构
+
+![SiliconAgent 异构大小脑架构](docs/images/architecture.svg)
+
+### 时空回溯 RAG（SSE 逐字流式 Markdown 渲染）
+![时空回溯 RAG 控制台](docs/images/preview-rag.svg)
+
+### 硬件遥测与双保险隐私红线
+![硬件遥测与隐私红线](docs/images/preview-telemetry.svg)
+
+---
+
 ## 核心特性
 
 - **统一内存零拷贝去重**：基于 `ScreenCaptureKit` 捕获 `IOSurface` 帧，通过自定义 Metal Compute Shader（`MTLStorageModeShared` + `CVMetalTextureCache`）在 GPU 原地计算 64-bit 感知哈希（pHash），画面静止直接丢弃，大幅降低无效 OCR 与 SSD 写入。

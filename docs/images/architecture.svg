@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="520" rx="16" fill="url(#bg)"/>
+  <text x="480" y="38" text-anchor="middle" fill="#f8fafc" font-size="20" font-weight="700">SiliconAgent — Apple Silicon 异构大小脑端侧架构</text>
+  <text x="480" y="58" text-anchor="middle" fill="#94a3b8" font-size="12">16GB 统一内存零拷贝 · NPU/Metal 低功耗常驻 + MLX GPU 潮汐按需爆发 · 100% 本地离线</text>
+
+  <!-- Layer 1: Perception -->
+  <rect x="40" y="80" width="880" height="72" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <rect x="40" y="80" width="6" height="72" rx="3" fill="url(#cyanGrad)"/>
+  <text x="64" y="106" fill="#38bdf8" font-size="13" font-weight="700">感知与输入层 (Perception)</text>
+  <rect x="64" y="116" width="250" height="26" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="189" y="133" text-anchor="middle" fill="#e2e8f0" font-size="11.5">ScreenCaptureKit (IOSurface 零拷贝帧)</text>
+  <rect x="334" y="116" width="240" height="26" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="454" y="133" text-anchor="middle" fill="#e2e8f0" font-size="11.5">NSPasteboard 剪贴板实时监听</text>
+  <rect x="594" y="116" width="300" height="26" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="744" y="133" text-anchor="middle" fill="#e2e8f0" font-size="11.5">窗口切换事件 + 无风扇热状态自适应采样</text>
+
+  <line x1="480" y1="152" x2="480" y2="174" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 2: Cerebellum -->
+  <rect x="40" y="178" width="880" height="96" rx="12" fill="#1e293b" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="40" y="178" width="6" height="96" rx="3" fill="url(#greenGrad)"/>
+  <text x="64" y="203" fill="#34d399" font-size="13" font-weight="700">小脑：NPU + Metal 常驻管线（功耗 &lt; 1W · 常驻内存 ~100MB）</text>
+
+  <rect x="64" y="216" width="196" height="44" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="162" y="234" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="600">1. Metal pHash 去重</text>
+  <text x="162" y="250" text-anchor="middle" fill="#94a3b8" font-size="10">GPU 9×8 降采样 · 静止帧直丢</text>
+
+  <rect x="276" y="216" width="204" height="44" rx="8" fill="#0f172a" stroke="#ef4444" stroke-opacity="0.6"/>
+  <text x="378" y="234" text-anchor="middle" fill="#f87171" font-size="11.5" font-weight="600">2. 双保险隐私红线</text>
+  <text x="378" y="250" text-anchor="middle" fill="#94a3b8" font-size="10">黑名单/密码/IP/密钥 不落盘</text>
+
+  <rect x="496" y="216" width="196" height="44" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="594" y="234" text-anchor="middle" fill="#e2e8f0" font-size="11.5" font-weight="600">3. Apple Vision OCR</text>
+  <text x="594" y="250" text-anchor="middle" fill="#94a3b8" font-size="10">中英文/代码原生硬件加速</text>
+
+  <rect x="708" y="216" width="192" height="44" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="804" y="234" text-anchor="middle" fill="#a78bfa" font-size="11.5" font-weight="600">4. ANE 语义向量化</text>
+  <text x="804" y="250" text-anchor="middle" fill="#94a3b8" font-size="10">Core ML / NL + SIMD 384d</text>
+
+  <line x1="480" y1="274" x2="480" y2="296" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 3: Memory -->
+  <rect x="40" y="300" width="880" height="68" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
+  <rect x="40" y="300" width="6" height="68" rx="3" fill="#3b82f6"/>
+  <text x="64" y="324" fill="#60a5fa" font-size="13" font-weight="700">本地长期记忆库 (Local Long-Term Memory)</text>
+  <rect x="64" y="334" width="390" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="259" y="350" text-anchor="middle" fill="#e2e8f0" font-size="11">SQLite WAL + FTS5 + Accelerate vDSP 混合检索 + 相对时间解析</text>
+  <rect x="474" y="334" width="426" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="687" y="350" text-anchor="middle" fill="#e2e8f0" font-size="11">VideoToolbox HEIC 硬件高压缩关键帧 + macOS Keychain 密钥锚点</text>
+
+  <line x1="480" y1="368" x2="480" y2="390" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Layer 4: Brain -->
+  <rect x="40" y="394" width="880" height="102" rx="12" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.2"/>
+  <rect x="40" y="394" width="6" height="102" rx="3" fill="url(#purpleGrad)"/>
+  <text x="64" y="420" fill="#c084fc" font-size="13" font-weight="700">大脑：GPU 潮汐按需爆发层（MLX 4-bit · 峰值 ~5GB · 空闲自动卸载清缓存）</text>
+
+  <rect x="64" y="434" width="265" height="46" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="196" y="453" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="600">SSE 流式时空回溯 RAG</text>
+  <text x="196" y="470" text-anchor="middle" fill="#94a3b8" font-size="10">Qwen2.5-7B-4bit · 逐字 Markdown 渲染</text>
+
+  <rect x="347" y="434" width="265" height="46" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="479" y="453" text-anchor="middle" fill="#c084fc" font-size="11.5" font-weight="600">主动洞察与每日复盘</text>
+  <text x="479" y="470" text-anchor="middle" fill="#94a3b8" font-size="10">报错聚类 / 日程提取 / 内置 Markdown 报告</text>
+
+  <rect x="630" y="434" width="270" height="46" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="765" y="453" text-anchor="middle" fill="#34d399" font-size="11.5" font-weight="600">系统级受控执行 (Action)</text>
+  <text x="765" y="470" text-anchor="middle" fill="#94a3b8" font-size="10">AppleScript / Shortcuts / 白名单 CLI 沙箱</text>
+</svg>
