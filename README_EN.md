@@ -9,13 +9,13 @@ Built around a heterogeneous **“Always-on Low-Power NPU/Metal Cerebellum + On-
 
 ## Architecture & UI Preview
 
-![SiliconAgent Architecture](docs/images/architecture.svg)
+![SiliconAgent Architecture](docs/images/architecture-en.svg)
 
 ### Temporal RAG & Streaming Markdown Console
-![Temporal RAG Console](docs/images/preview-rag.svg)
+![Temporal RAG Console](docs/images/preview-rag-en.svg)
 
 ### Hardware Telemetry & Dual-Layer Privacy Guard
-![Hardware Telemetry & Privacy Guard](docs/images/preview-telemetry.svg)
+![Hardware Telemetry & Privacy Guard](docs/images/preview-telemetry-en.svg)
 
 ---
 

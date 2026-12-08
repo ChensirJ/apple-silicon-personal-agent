@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif">
+  <defs>
+    <linearGradient id="iconGradEn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="984" height="604" rx="14" fill="#1c1c1e" stroke="#3a3a3c" stroke-width="1.5"/>
+  <path d="M 22 8 H 978 A 14 14 0 0 1 992 22 V 42 H 8 V 22 A 14 14 0 0 1 22 8 Z" fill="#2c2c2e"/>
+  <circle cx="28" cy="25" r="6" fill="#ff5f57"/>
+  <circle cx="48" cy="25" r="6" fill="#febc2e"/>
+  <circle cx="68" cy="25" r="6" fill="#28c840"/>
+  <text x="500" y="29" text-anchor="middle" fill="#e5e5ea" font-size="12.5" font-weight="600">SiliconAgent Console</text>
+  <line x1="8" y1="42" x2="992" y2="42" stroke="#38383a"/>
+
+  <!-- Sidebar -->
+  <rect x="8" y="42" width="212" height="570" fill="#242426"/>
+  <line x1="220" y1="42" x2="220" y2="612" stroke="#38383a"/>
+
+  <rect x="24" y="60" width="34" height="34" rx="9" fill="url(#iconGradEn)"/>
+  <text x="41" y="82" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">S</text>
+  <text x="68" y="74" fill="#ffffff" font-size="14" font-weight="700">SiliconAgent</text>
+  <text x="68" y="90" fill="#8e8e93" font-size="10.5">On-Device Silicon Agent</text>
+
+  <rect x="18" y="114" width="192" height="36" rx="8" fill="#3a3a3c"/>
+  <rect x="26" y="121" width="22" height="22" rx="5" fill="#0a84ff"/>
+  <text x="58" y="136" fill="#ffffff" font-size="12.5" font-weight="600">Memory RAG</text>
+  <rect x="166" y="123" width="34" height="18" rx="9" fill="#48484a"/>
+  <text x="183" y="135" text-anchor="middle" fill="#e5e5ea" font-size="10.5">328</text>
+
+  <rect x="26" y="162" width="22" height="22" rx="5" fill="#bf5af2" fill-opacity="0.22"/>
+  <text x="58" y="177" fill="#d1d1d6" font-size="12.5">Insights</text>
+
+  <rect x="26" y="202" width="22" height="22" rx="5" fill="#32d2f2" fill-opacity="0.22"/>
+  <text x="58" y="217" fill="#d1d1d6" font-size="12.5">Brain &amp; Tools</text>
+
+  <rect x="26" y="242" width="22" height="22" rx="5" fill="#30d158" fill-opacity="0.22"/>
+  <text x="58" y="257" fill="#d1d1d6" font-size="12.5">Hardware &amp; Privacy</text>
+
+  <!-- Bottom status card -->
+  <rect x="20" y="486" width="188" height="112" rx="11" fill="#2c2c2e" stroke="#3a3a3c"/>
+  <circle cx="35" cy="505" r="4" fill="#30d158"/>
+  <text x="46" y="509" fill="#ffffff" font-size="11.5" font-weight="600">Monitoring Active</text>
+  <text x="32" y="530" fill="#8e8e93" font-size="10">RAM</text>
+  <text x="32" y="546" fill="#ffffff" font-size="12" font-family="SF Mono, Menlo, monospace">96 MB</text>
+  <line x1="102" y1="524" x2="102" y2="548" stroke="#48484a"/>
+  <text x="114" y="530" fill="#8e8e93" font-size="10">GPU Brain</text>
+  <text x="114" y="546" fill="#30d158" font-size="12" font-weight="600">Standby</text>
+  <rect x="30" y="560" width="168" height="26" rx="7" fill="#3a3a3c"/>
+  <text x="114" y="577" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="600">Pause</text>
+
+  <!-- Header -->
+  <text x="242" y="70" fill="#ffffff" font-size="16" font-weight="700">Memory RAG</text>
+  <text x="242" y="86" fill="#8e8e93" font-size="11">Stored: Terminal (642 chars) · Metal pHash Dedup 78.4%</text>
+  <rect x="840" y="56" width="94" height="26" rx="6" fill="#2c2c2e" stroke="#48484a"/>
+  <text x="887" y="73" text-anchor="middle" fill="#e5e5ea" font-size="11.5">Capture Now</text>
+  <rect x="942" y="56" width="30" height="26" rx="6" fill="#2c2c2e" stroke="#48484a"/>
+  <text x="957" y="73" text-anchor="middle" fill="#e5e5ea" font-size="12">↻</text>
+  <line x1="220" y1="98" x2="992" y2="98" stroke="#38383a"/>
+
+  <!-- Search bar -->
+  <rect x="242" y="114" width="516" height="36" rx="9" fill="#2c2c2e" stroke="#48484a"/>
+  <text x="260" y="136" fill="#ffffff" font-size="12.5">Which port was already in use in Terminal yesterday?</text>
+  <rect x="768" y="114" width="72" height="36" rx="9" fill="#2c2c2e" stroke="#48484a"/>
+  <text x="804" y="136" text-anchor="middle" fill="#e5e5ea" font-size="12.5">Search</text>
+  <rect x="850" y="114" width="122" height="36" rx="9" fill="#0a84ff"/>
+  <text x="911" y="136" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="600">✦ Ask GPU Brain</text>
+
+  <!-- Streaming Markdown RAG Card -->
+  <rect x="242" y="164" width="730" height="162" rx="12" fill="#0d2633" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <text x="260" y="186" fill="#22d3ee" font-size="12" font-weight="700">GPU Brain RAG Answer (Qwen2.5-7B-4bit · SSE Streaming Markdown)</text>
+  <text x="260" y="210" fill="#f1f5f9" font-size="12.5">Based on yesterday's local Terminal snapshots, you hit a port conflict while starting the MLX server:</text>
+  <text x="268" y="234" fill="#38bdf8" font-size="12.5" font-weight="700">•</text>
+  <text x="282" y="234" fill="#e2e8f0" font-size="12.5">Port in conflict: localhost:11435 (OSError: [Errno 48] Address already in use)</text>
+  <text x="268" y="256" fill="#38bdf8" font-size="12.5" font-weight="700">•</text>
+  <text x="282" y="256" fill="#e2e8f0" font-size="12.5">Process holding port: background Python MLX server (PID 55593)</text>
+  <text x="268" y="278" fill="#38bdf8" font-size="12.5" font-weight="700">•</text>
+  <text x="282" y="278" fill="#e2e8f0" font-size="12.5">Resolution: terminated via lsof -ti :11435 | xargs kill -9 and restarted cleanly.</text>
+  <text x="260" y="308" fill="#64748b" font-size="11">TTFT 0.9s · 6 local memories matched · Auto-unloads ~4.8GB RAM after 180s idle</text>
+
+  <!-- Bottom Split -->
+  <line x1="220" y1="340" x2="992" y2="340" stroke="#38383a"/>
+  <text x="242" y="362" fill="#8e8e93" font-size="11.5" font-weight="600">Matches (6)</text>
+
+  <rect x="238" y="374" width="300" height="72" rx="9" fill="#1b2a3c" stroke="#0a84ff"/>
+  <text x="250" y="394" fill="#ffffff" font-size="12.5" font-weight="600">Terminal</text>
+  <text x="524" y="394" text-anchor="end" fill="#8e8e93" font-size="10.5">23:00</text>
+  <text x="250" y="413" fill="#a1a1aa" font-size="11">OSError: [Errno 48] Address already in use :11435</text>
+  <rect x="250" y="422" width="136" height="16" rx="8" fill="#0a84ff" fill-opacity="0.22"/>
+  <text x="318" y="433" text-anchor="middle" fill="#60a5fa" font-size="9.5">Time Range (Yesterday)</text>
+
+  <rect x="238" y="454" width="300" height="68" rx="9" fill="#2c2c2e" stroke="#3a3a3c"/>
+  <text x="250" y="474" fill="#ffffff" font-size="12.5" font-weight="600">Xcode / Swift 6</text>
+  <text x="524" y="474" text-anchor="end" fill="#8e8e93" font-size="10.5">22:45</text>
+  <text x="250" y="493" fill="#a1a1aa" font-size="11">Build complete! (4.78s) SiliconAgentApp arm64</text>
+  <rect x="250" y="501" width="56" height="15" rx="7.5" fill="#0a84ff" fill-opacity="0.18"/>
+  <text x="278" y="512" text-anchor="middle" fill="#60a5fa" font-size="9.5">Screen</text>
+
+  <rect x="238" y="530" width="300" height="68" rx="9" fill="#2c2c2e" stroke="#3a3a3c"/>
+  <text x="250" y="550" fill="#ffffff" font-size="12.5" font-weight="600">Terminal</text>
+  <text x="524" y="550" text-anchor="end" fill="#8e8e93" font-size="10.5">22:24</text>
+  <text x="250" y="569" fill="#a1a1aa" font-size="11">[TidalBrain] Listening on http://localhost:11435</text>
+  <rect x="250" y="577" width="56" height="15" rx="7.5" fill="#0a84ff" fill-opacity="0.18"/>
+  <text x="278" y="588" text-anchor="middle" fill="#60a5fa" font-size="9.5">Screen</text>
+
+  <!-- Right Inspector -->
+  <line x1="552" y1="340" x2="552" y2="612" stroke="#38383a"/>
+  <text x="572" y="366" fill="#ffffff" font-size="14" font-weight="700">Terminal — zsh (apple-silicon-personal-agent)</text>
+  <text x="572" y="384" fill="#8e8e93" font-size="10.5" font-family="SF Mono, Menlo, monospace">2026-12-07 23:00:53 · pHash e9f3f3d3f3f3e36b</text>
+  <rect x="572" y="398" width="400" height="196" rx="10" fill="#141416" stroke="#3a3a3c"/>
+  <text x="588" y="422" fill="#8e8e93" font-size="11">Vision OCR Text</text>
+  <text x="588" y="448" fill="#4ade80" font-size="11" font-family="SF Mono, Menlo, monospace">$ python3 brain/mlx_brain_server.py --port 11435</text>
+  <text x="588" y="468" fill="#f87171" font-size="11" font-family="SF Mono, Menlo, monospace">OSError: [Errno 48] Address already in use</text>
+  <text x="588" y="492" fill="#94a3b8" font-size="11" font-family="SF Mono, Menlo, monospace">$ lsof -ti :11435 | xargs kill -9</text>
+  <text x="588" y="514" fill="#38bdf8" font-size="11" font-family="SF Mono, Menlo, monospace">[TidalBrain] Listening on http://localhost:11435</text>
+  <text x="588" y="536" fill="#38bdf8" font-size="11" font-family="SF Mono, Menlo, monospace">(MLX=True, model=Qwen2.5-7B-Instruct-4bit)</text>
+</svg>
